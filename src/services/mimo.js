@@ -4,7 +4,7 @@
  */
 
 const API_KEY = import.meta.env.VITE_MIMO_API_KEY
-const BASE_URL = import.meta.env.VITE_MIMO_BASE_URL || 'https://api.mimo.mi.com/v1'
+const BASE_URL = import.meta.env.VITE_MIMO_BASE_URL || 'https://api.xiaomimimo.com/v1'
 const MODEL = import.meta.env.VITE_MIMO_MODEL || 'mimo-v2-flash'
 
 /**

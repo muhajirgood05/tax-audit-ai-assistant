@@ -26,7 +26,7 @@ npm run dev
 Set your MiMo API key in `.env`:
 ```
 VITE_MIMO_API_KEY=your-api-key-here
-VITE_MIMO_BASE_URL=https://api.mimo.mi.com/v1
+VITE_MIMO_BASE_URL=https://api.xiaomimimo.com/v1
 ```
 
 ## Project Structure
